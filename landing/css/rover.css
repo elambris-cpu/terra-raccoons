@@ -1,0 +1,131 @@
+/* Rover Buttons — из Rover Controls Export.html */
+
+.rover-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rover-row {
+  position: relative;
+  display: flex;
+  gap: 8px;
+}
+
+.rover-btn {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 52px;
+  padding: 0 10px;
+  border: 0;
+  background: linear-gradient(180deg, rgba(201,211,224,.05) 0%, rgba(201,211,224,.02) 100%);
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+  clip-path: polygon(
+    0 0, 14px 0, 18px 4px, calc(100% - 18px) 4px, calc(100% - 14px) 0, 100% 0,
+    100% 100%, calc(100% - 14px) 100%, calc(100% - 18px) calc(100% - 4px),
+    18px calc(100% - 4px), 14px 100%, 0 100%
+  );
+  transition: background .3s ease, box-shadow .3s ease;
+  font-family: inherit;
+}
+
+.rover-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, rgba(201,211,224,.055) 0 1px, rgba(201,211,224,0) 1px 3px);
+  pointer-events: none;
+  opacity: .55;
+  z-index: 1;
+}
+
+.rover-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 0 1px var(--border-primary), inset 0 0 12px rgba(201,211,224,.08);
+  pointer-events: none;
+  clip-path: inherit;
+  transition: box-shadow .3s ease;
+  z-index: 4;
+}
+
+.rover-btn .label {
+  font-family: 'JetBrains Mono', 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  position: relative;
+  z-index: 3;
+}
+
+.rover-btn.is-on {
+  background: linear-gradient(180deg, rgba(108,228,255,.18) 0%, rgba(108,228,255,.05) 100%);
+  box-shadow: 0 0 20px rgba(108,228,255,.25);
+}
+
+.rover-btn.is-on::after {
+  box-shadow: inset 0 0 0 1px var(--border-primary), inset 0 0 14px rgba(108,228,255,.15);
+}
+
+.rover-btn.is-on .label {
+  color: var(--rc-cyan-hot);
+  text-shadow: 0 0 8px rgba(108,228,255,.85);
+}
+
+/* Claws overlay */
+.rover-claws {
+  position: absolute;
+  pointer-events: none;
+  z-index: 6;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+}
+
+.rover-claws .claw {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--rc-cyan);
+  filter: drop-shadow(0 0 6px rgba(108,228,255,.8));
+}
+
+.rover-claws .claw.tl { top: 0;    left: 0;   border-right: 0; border-bottom: 0; }
+.rover-claws .claw.tr { top: 0;    right: 0;  border-left: 0;  border-bottom: 0; }
+.rover-claws .claw.bl { bottom: 0; left: 0;   border-right: 0; border-top: 0; }
+.rover-claws .claw.br { bottom: 0; right: 0;  border-left: 0;  border-top: 0; }
+
+/* Glassmorphism кнопки (для вторичных CTA) */
+.glass-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 12px;
+  padding: 14px 24px;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+  font-family: inherit;
+}
+
+.glass-btn:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--border-active);
+}
+
+.glass-btn--primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-color: transparent;
+}

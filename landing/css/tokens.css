@@ -1,0 +1,43 @@
+:root {
+  /* Backgrounds */
+  --bg-primary:    #0a0e27;
+  --bg-secondary:  #1a1f3a;
+  --bg-card:       rgba(255, 255, 255, 0.06);
+  --bg-card-hover: rgba(255, 255, 255, 0.08);
+  --bg-overlay:    rgba(0, 0, 0, 0.95);
+
+  /* Brand colours */
+  --color-primary:      #667eea;
+  --color-primary-dark: #764ba2;
+  --color-info:         #60a5fa;
+  --color-success:      #2ecc71;
+  --color-warning:      #f1c40f;
+  --color-error:        #e74c3c;
+
+  /* Currency accents */
+  --color-tf:     #fbbf24;
+  --color-tf-2:   #f59e0b;
+  --color-cyan:   #22d3ee;
+  --color-cyan-2: #67e8f9;
+
+  /* Rover-tabs accents */
+  --rc-cyan:     #6ce4ff;
+  --rc-cyan-hot: #e7faff;
+
+  /* Borders */
+  --border-primary:   rgba(255, 255, 255, 0.12);
+  --border-secondary: rgba(255, 255, 255, 0.08);
+  --border-active:    rgba(255, 255, 255, 0.25);
+
+  /* Text */
+  --text-primary:   rgba(255, 255, 255, 0.9);
+  --text-secondary: rgba(255, 255, 255, 0.7);
+  --text-muted:     rgba(255, 255, 255, 0.6);
+  --text-disabled:  rgba(255, 255, 255, 0.4);
+
+  /* Shadows */
+  --shadow-sm:   0 2px 8px rgba(0, 0, 0, 0.15);
+  --shadow-md:   0 4px 16px rgba(0, 0, 0, 0.25);
+  --shadow-lg:   0 10px 40px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px rgba(255, 255, 255, 0.08);
+}
